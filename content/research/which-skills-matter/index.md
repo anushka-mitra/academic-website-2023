@@ -14,7 +14,10 @@ image:
   focal_point: ""
   preview_only: true
 type: publication
-url_pdf: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7683899
+url_pdf: /research/which-skills-matter/soft-skills-hard-times.pdf
+links:
+  - name: SSRN
+    url: https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7683899
 publication: ""
 projects: []
 resources:
